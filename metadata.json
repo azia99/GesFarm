@@ -1,0 +1,6 @@
+{
+  "name": "AgriGest",
+  "description": "Une solution complète pour la gestion de votre ferme : suivi des cultures, du bétail, des tâches et de l'inventaire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
